@@ -8,8 +8,8 @@ O Integra+ tem como objetivo auxiliar no gerenciamento de cursos e treinamentos,
 
 ## Equipe
 
-- Integrantes: (colocar nomes dos integrantes)
-- Curso: Desenvolvimento de Sistemas
+- Integrantes: Adrielly, Ana Luiza, Giovanna, Isabella e Katieli
+- Curso: Análise e Desenvolvimento de Sistemas
 - Atividade: Back-end
 
 ## Projeto
