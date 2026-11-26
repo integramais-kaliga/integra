@@ -1,37 +1,34 @@
-<mxfile host="app.diagrams.net" modified="2026-11-19T00:00:00.000Z" agent="ChatGPT" version="24.7.17">
-  <diagram id="usecase" name="Diagrama de Casos de Uso">
-    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
-      <root>
-        <mxCell id="0"/><mxCell id="1" parent="0"/>
-        <mxCell id="sys" value="Sistema Integra+" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1E5AA8;fillColor=#FFFFFF;fontStyle=1;fontSize=18;align=center;verticalAlign=top;spacingTop=10;" vertex="1" parent="1"><mxGeometry x="340" y="40" width="610" height="690" as="geometry"/></mxCell>
-        <mxCell id="admin" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="110" y="180" width="60" height="100" as="geometry"/></mxCell>
-        <mxCell id="inst" value="Instrutor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="110" y="400" width="60" height="100" as="geometry"/></mxCell>
-        <mxCell id="aluno" value="Aluno/Colaborador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="110" y="600" width="60" height="100" as="geometry"/></mxCell>
-        <mxCell id="login" value="Fazer login" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="90" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="users" value="Gerenciar usuários" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="160" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="courses" value="Cadastrar cursos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="230" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="train" value="Cadastrar treinamentos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="300" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="classes" value="Gerenciar turmas" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="370" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="reports" value="Emitir relatórios" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="440" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="consult" value="Consultar cursos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="510" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="enroll" value="Realizar inscrição" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="580" width="210" height="50" as="geometry"/></mxCell>
-        <mxCell id="progress" value="Acompanhar progresso" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="540" y="650" width="210" height="50" as="geometry"/></mxCell>
-        <!-- associações -->
-        <mxCell id="e1" style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="login"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e2" style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="users"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e3" style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="courses"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e4" style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="train"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e5" style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="classes"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e6" style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="reports"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e7" style="endArrow=none;html=1;" edge="1" parent="1" source="inst" target="login"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e8" style="endArrow=none;html=1;" edge="1" parent="1" source="inst" target="classes"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e9" style="endArrow=none;html=1;" edge="1" parent="1" source="inst" target="consult"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e10" style="endArrow=none;html=1;" edge="1" parent="1" source="inst" target="progress"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e11" style="endArrow=none;html=1;" edge="1" parent="1" source="aluno" target="login"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e12" style="endArrow=none;html=1;" edge="1" parent="1" source="aluno" target="consult"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e13" style="endArrow=none;html=1;" edge="1" parent="1" source="aluno" target="enroll"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e14" style="endArrow=none;html=1;" edge="1" parent="1" source="aluno" target="progress"><mxGeometry relative="1" as="geometry"/></mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Casos de Uso - Integra Mais</title>
+</head>
+<body>
+
+<h1>Sistema Integra Mais</h1>
+<h2>Diagrama de Casos de Uso</h2>
+
+<p><b>Cliente:</b></p>
+<ul>
+    <li>Consultar salas</li>
+    <li>Ver disponibilidade</li>
+    <li>Realizar reserva</li>
+    <li>Cancelar reserva</li>
+</ul>
+
+<p><b>Funcionário:</b></p>
+<ul>
+    <li>Cadastrar clientes</li>
+    <li>Consultar reservas</li>
+    <li>Gerenciar reservas</li>
+</ul>
+
+<p><b>Administrador:</b></p>
+<ul>
+    <li>Cadastrar salas</li>
+    <li>Atualizar salas</li>
+    <li>Gerenciar funcionários</li>
+</ul>
+
+</body>
+</html>

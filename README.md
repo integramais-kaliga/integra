@@ -11,7 +11,7 @@ A empresa busca oferecer praticidade, organização e inovação por meio de esp
 
 Entre os serviços oferecidos estão: 
 
-Aluguel de espaços de trabalho. 
+Aluguel de espaços de trabalho.
 
 Salas para reuniões. 
 
@@ -47,7 +47,7 @@ Spaces: oferece ambientes modernos para trabalho, colaboração e desenvolviment
 
 A Integra+ poderá buscar seu espaço nesse mercado oferecendo um atendimento de qualidade, preços acessíveis, boa estrutura e facilidade na utilização dos serviços. 
 
-## Tecnologia e inovação
+## Tecnologia e inovacao
 O mercado de coworking possui empresas que oferecem espaços compartilhados e serviços semelhantes. Entre as marcas conhecidas nesse segmento estão: 
 
 WeWork: oferece espaços de trabalho compartilhados, escritórios privativos e salas de reunião. 
